@@ -1,0 +1,13 @@
+# Changes here will be overwritten by Copier
+_commit: 852fd5a
+_src_path: https://github.com/python-project-templates/base.git
+add_benchmarks: false
+add_docs: false
+add_extension: python
+add_wiki: false
+email: dev@1kbgz.com
+github: tkp-aliases
+project_description: Alias for css-pydantic
+project_name: pydantic-css
+python_version_primary: '3.11'
+team: the pydantic-css authors
